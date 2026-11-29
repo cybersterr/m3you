@@ -6498,48 +6498,53 @@ https://livestream.sunnxt.com/ed4c67ad957644b69361651d9101107e/ChintuTVB_IN_inde
 #EXTINF:-1 tvg-id="1262" tvg-logo="" group-title="⭕️ JIOTV+ | GENERAL",1262
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTHTTP:{"Cookie":"hdnea=","User-Agent":""}
-https://in-mc-vod.fancode.com/mumbai/4251151_english_hls_acdf23ee4415372_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795944637~acl=/*~id=27960741087317677528212976949345~hmac=0435ef8b67b139ac48f7b43469fc061e58ef9638f9c8e96d9d6c5d62b1e94d0b
 #EXTINF:-1 tvg-id="1263" tvg-logo="" group-title="⭕️ JIOTV+ | GENERAL",1263
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTHTTP:{"Cookie":"hdnea=","User-Agent":""}
-https://in-mc-vod.fancode.com/mumbai/4251057_english_hls_532c94c02873604_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795944637~acl=/*~id=27960741087317677528212976949345~hmac=0435ef8b67b139ac48f7b43469fc061e58ef9638f9c8e96d9d6c5d62b1e94d0b
 #EXTINF:-1 tvg-id="1264" tvg-logo="" group-title="⭕️ JIOTV+ | GENERAL",1264
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTHTTP:{"Cookie":"hdnea=","User-Agent":""}
-https://in-mc-vod.fancode.com/mumbai/4250913_english_hls_5dc23e5c3848724_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795944637~acl=/*~id=27960741087317677528212976949345~hmac=0435ef8b67b139ac48f7b43469fc061e58ef9638f9c8e96d9d6c5d62b1e94d0b
 #EXTINF:-1 tvg-id="1265" tvg-logo="" group-title="⭕️ JIOTV+ | GENERAL",1265
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTHTTP:{"Cookie":"hdnea=","User-Agent":""}
-https://in-mc-vod.fancode.com/mumbai/4250971_english_hls_3f6d3e461972940_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2811/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795944637~acl=/*~id=27960741087317677528212976949345~hmac=0435ef8b67b139ac48f7b43469fc061e58ef9638f9c8e96d9d6c5d62b1e94d0b
 #EXTINF:-1 tvg-id="1266" tvg-logo="" group-title="⭕️ JIOTV+ | GENERAL",1266
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTHTTP:{"Cookie":"hdnea=","User-Agent":""}
-https://in-mc-vod.fancode.com/mumbai/4250017_english_hls_0f3078357e4413_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2811/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795944637~acl=/*~id=27960741087317677528212976949345~hmac=0435ef8b67b139ac48f7b43469fc061e58ef9638f9c8e96d9d6c5d62b1e94d0b
 #EXTINF:-1 tvg-id="1267" tvg-logo="" group-title="⭕️ JIOTV+ | GENERAL",1267
 #KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f22e996f6bd18b571e3f9d25167a0526
 #EXTHTTP:{"Cookie":"hdnea=","User-Agent":""}
-https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247698_english_924643/ad-drm-h264/master.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/qoimhrlgrb/out/v1/182bce1f6b9b46b4aa3c1575aef5ff7a/cenc.mpd
 #EXTINF:-1 tvg-id="1268" tvg-logo="" group-title="⭕️ JIOTV+ | GENERAL",1268
 #KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ea92e2f4ec746aa5e64fd9c4fc6ed3e9
 #EXTHTTP:{"Cookie":"hdnea=","User-Agent":""}
-https://in-mc-vod.fancode.com/mumbai/4250888_english_hls_2b8e33f44e79993_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kxpg5rl6v6/out/v1/8f60215ae257441e8b1cbe44c31839b1/cenc.mpd
 #EXTINF:-1 tvg-id="1269" tvg-logo="" group-title="⭕️ JIOTV+ | GENERAL",1269
 #KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=417b7577df2477d1842a4bb9eee852bc
 #EXTHTTP:{"Cookie":"hdnea=","User-Agent":""}
-https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795917393~acl=/*~id=75054477103545070874122648723000~hmac=e6e775da1265352704fdbf6fcab63b8ca5d0f9f8a48b202dfc9b57ea204567e6
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd
 #EXTINF:-1 tvg-id="1270" tvg-logo="" group-title="⭕️ JIOTV+ | GENERAL",1270
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#EXTHTTP:{"Cookie":"hdnea=","User-Agent":""}
-https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795917393~acl=/*~id=75054477103545070874122648723000~hmac=e6e775da1265352704fdbf6fcab63b8ca5d0f9f8a48b202dfc9b57ea204567e6
-#EXTINF:-1 tvg-id="1271" tvg-logo="" group-title="⭕️ JIOTV+ | GENERAL",1271
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#EXTHTTP:{"Cookie":"hdnea=","User-Agent":""}
-https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795917393~acl=/*~id=75054477103545070874122648723000~hmac=e6e775da1265352704fdbf6fcab63b8ca5d0f9f8a48b202dfc9b57ea204567e6
-#EXTINF:-1 tvg-id="1272" tvg-logo="" group-title="⭕️ JIOTV+ | GENERAL",1272
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5164e6d05164a2d65fa8fcc962aa4861
 #EXTHTTP:{"Cookie":"hdnea=","User-Agent":""}
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
+#EXTINF:-1 tvg-id="1271" tvg-logo="" group-title="⭕️ JIOTV+ | GENERAL",1271
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e172cb6887761bf883aa925e173e7b67
+#EXTHTTP:{"Cookie":"hdnea=","User-Agent":""}
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc.mpd
+#EXTINF:-1 tvg-id="1272" tvg-logo="" group-title="⭕️ JIOTV+ | GENERAL",1272
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3d32bdfa5fe52cf74567eb20716b5a65
+#EXTHTTP:{"Cookie":"hdnea=","User-Agent":""}
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qkvxe8ubng/out/v1/dcedefedc735415a9f9d36d3d3016629/cenc.mpd
 #EXTINF:-1 tvg-id="1273" tvg-logo="" group-title="⭕️ JIOTV+ | GENERAL",1273
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=27ae4995704be63440c0dcb001b2abbd
@@ -6547,24 +6552,44 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/znpxp4vhyl/out/v1/2a14edb0fa434870a70679d37f5f013c/cenc.mpd
 #EXTINF:-1 tvg-id="1274" tvg-logo="" group-title="⭕️ JIOTV+ | GENERAL",1274
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=bd2b00bce574c33af46d0538937b3ac3
+#KODIPROP:inputstream.adaptive.license_key=72a3574c534811db5a4804695a184221
 #EXTHTTP:{"Cookie":"hdnea=","User-Agent":""}
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/emn1qibfun/out/v1/0e442a73dc9841158975a938f8b31087/cenc.mpd
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nl9acyq8n3/out/v1/5dc4b6dd4c094ccb8c3c92e03e87cda7/cenc.mpd
 #EXTINF:-1 tvg-id="1275" tvg-logo="" group-title="⭕️ JIOTV+ | GENERAL",1275
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=53ea1027d2bf2893a552cf15bc0366de
+#KODIPROP:inputstream.adaptive.license_key=34ccd3400fc55f457c135d10d1fa2124
 #EXTHTTP:{"Cookie":"hdnea=","User-Agent":""}
-https://a209live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprHolbBhprCsLbA2Zha2FtYWkCeChmaWQ6MDFhMjIyMDktMmEwNi03MzhhLWE5YjctMWYyNTY5N2Y5ZGEyGQE4oQWhAngzL2tzY2hscHBudmcvb3V0L3YxLzgxOTdjOGUwNTVjOTRhODY4NjIzNjUzYWM1NWMxMGJmWCCQIl0iMkn-_yRuiNahK4EhNXRHdqaKzmJMvmja8kywzg/IAD/ecb5167adc48418f9e275a06ed14a1f9/v1/dash/590183725645/imdb_amagi_amzn1_dv_live_csid_5357cf2a-51c8-4fa5-b996-cd307e0b7edc_us-east-1_iad_dash_h264/startover/clients/dash/manipulated-manifest-iad-prod/enc/kschlppnvg/out/v1/8197c8e055c94a868623653ac55c10bf/6044aefa-bb1a-4dcf-a343-a09925b2a442-cenc.mpd?aws.sessionId=ae233934-9ef6-4e7d-8ea9-eea6d9e3ef80
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xvlzg8gwhv/out/v1/20075dc33ebb454f9faf918a67a4d7f4/cenc.mpd
 #EXTINF:-1 tvg-id="1276" tvg-logo="" group-title="⭕️ JIOTV+ | GENERAL",1276
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=09f952780ba5b30bc222439aaa3ac09b
+#KODIPROP:inputstream.adaptive.license_key=bd62fe6319a61a5a6f798213f1dda0b9
 #EXTHTTP:{"Cookie":"hdnea=","User-Agent":""}
-https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/3e2jwzlivy/out/v1/8093f930120e4a9ca62422f5b18ded4f/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrgfarhfhm/out/v1/5bc621696020445591a65f408b0da0f9/cenc.mpd
 #EXTINF:-1 tvg-id="1277" tvg-logo="" group-title="⭕️ JIOTV+ | GENERAL",1277
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ad2fd224bbd23bb898ec346ebf1bd59f
+#KODIPROP:inputstream.adaptive.license_key=c8dad1be3999d0aee9bf702316a03f6b
 #EXTHTTP:{"Cookie":"hdnea=","User-Agent":""}
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/72h1hddob2/out/v1/2f42cd5273e24fe2951db3b1d0dc6679/cenc.mpd
+https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/ugvo0vho9p/out/v1/fc7d1d525ec34aa589a2f02f40c92791/cenc.mpd
+#EXTINF:-1 tvg-id="1278" tvg-logo="" group-title="⭕️ JIOTV+ | GENERAL",1278
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=72a3574c534811db5a4804695a184221
+#EXTHTTP:{"Cookie":"hdnea=","User-Agent":""}
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ed2ez0prtb/out/v1/811d58e2ba00485eb2a4d5724a2ba196/cenc.mpd
+
+# ---------------=== 🔹SonyLiv🔹| Live Events ===-------------------
+
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="🔹️SonyLiv Live🔹️",2nd Test - Day 3 - 29 Nov 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795962278~acl=/*~id=44992699246326106113183778470940~hmac=0236ad43061e99ac138001e3f7a89e71c09710fe6773017f2f298992db339ee1
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="🔹️SonyLiv Live🔹️",2nd Test - Day 3 - 29 Nov 2026 [HIN]
+https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795962278~acl=/*~id=44992699246326106113183778470940~hmac=0236ad43061e99ac138001e3f7a89e71c09710fe6773017f2f298992db339ee1
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="🔹️SonyLiv Live🔹️",2nd Test - Day 3 - 29 Nov 2026 [TAM]
+https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795962278~acl=/*~id=44992699246326106113183778470940~hmac=0236ad43061e99ac138001e3f7a89e71c09710fe6773017f2f298992db339ee1
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="🔹️SonyLiv Live🔹️",2nd Test - Day 3 - 29 Nov 2026 [TEL]
+https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2811/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795962278~acl=/*~id=44992699246326106113183778470940~hmac=0236ad43061e99ac138001e3f7a89e71c09710fe6773017f2f298992db339ee1
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="🔹️SonyLiv Live🔹️",2nd Test - Day 3 - 29 Nov 2026 [KAN]
+https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2811/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795962278~acl=/*~id=44992699246326106113183778470940~hmac=0236ad43061e99ac138001e3f7a89e71c09710fe6773017f2f298992db339ee1
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029986/1795622273055554_DP_World_Tour_BMW_PGA_day4_landscape_thumb.jpg" group-title="🔹️SonyLiv Live🔹️",BMW Australian PGA Championship - Day 4 - 29 Nov 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_BMW2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795962278~acl=/*~id=44992699246326106113183778470940~hmac=0236ad43061e99ac138001e3f7a89e71c09710fe6773017f2f298992db339ee1
 
 # ---------------=== 🔵 LIVE | WORLDWIDE EVENTS ===-------------------
 
@@ -7221,11 +7246,25 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1
 
 #EXTM3U
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:03:02 AM 29-11-2026
+#LAST_UPDATE:08:02 AM 29-11-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:0
-#UPCOMING_COUNT:20
+#LIVE_COUNT:2
+#UPCOMING_COUNT:18
+
+#EXTINF:-1 tvg-id="B0HMC669H2" tvg-name="India tour of New Zealand 2026 - 2nd Test - New Zealand vs India" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.19313f89-c5fa-4a9c-9365-3678c06bba58/11/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",India tour of New Zealand 2026 - 2nd Test - New Zealand vs India
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=28fafa9deef54ae5492c4bacec4323e3:34ccd3400fc55f457c135d10d1fa2124
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/xvlzg8gwhv/out/v1/20075dc33ebb454f9faf918a67a4d7f4/cenc.mpd
+
+#EXTINF:-1 tvg-id="B0HBMT8GPF" tvg-name="Womens Big Bash League 2026 - 39th Match - Brisbane Heat Women vs Perth Scorchers Women" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.af84cfba-2a7f-48e7-bd8e-d70515f26873/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",Womens Big Bash League 2026 - 39th Match - Brisbane Heat Women vs Perth Scorchers Women
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ed6cbc6d1dd568da22abe5ab4bb705b6:9719c35de9d4de1ae60044ffc8e04b92
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/dnyxellnjk/out/v1/1b2e2fbf0948472692d642af94382452/cenc.mpd
 # =========================================
 # This m3u link is only for educational purposes
 # =========================================
