@@ -6531,26 +6531,426 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/igtio3ifkx/
 #EXTHTTP:{"Cookie":"hdnea=","User-Agent":""}
 https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/okogqfi87n/out/v1/325db00e13614e8796b6309387e6bd5b/cenc.mpd
 
+# ---------------=== 🔹SonyLiv🔹| Live Events ===-------------------
+
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795675408249264_UCL26_Real-Betis-vs-Como_live_landscape_thumb.jpg" group-title="🔹️SonyLiv Live🔹️",Real Betis vs Como - 9 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2043696/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796885639~acl=/*~id=97026241502063439198890524680110~hmac=d8f0936983a9141bd9a74900c0581d87193af520f82d8caf965d2c178e065d2e
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795676140611264_UCL26_Slovan-Bratislava-vs-FC-Shakhtar-Donetsk_live_landscape_thumb.jpg" group-title="🔹️SonyLiv Live🔹️",Slovan Bratislava vs Shakhtar Donetsk - 9 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2037141/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796885639~acl=/*~id=97026241502063439198890524680110~hmac=d8f0936983a9141bd9a74900c0581d87193af520f82d8caf965d2c178e065d2e
+
 # ---------------=== 🔵 LIVE | WORLDWIDE EVENTS ===-------------------
 
-
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",TNT_SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",WILLOW
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",SKY_CRICKET
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=Mozilla
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",FANCODE_[IND]
+#KODIPROP:inputstream.adaptive.stream_headers=referer=https://fancode.com/
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+https://in-mc-vod.fancode.com/mumbai/4251260_english_hls_d44875cc049423_7ta-di_h264/index.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",WILLOW
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ce23a58530bdaf5e6c2b4a48146d6368:32fbe2b1f2611062eb87f666b2b20a46
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecz7gw4ddx/out/v1/d391280cd3e9479e9f28b893b82ceb69/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",SKY_CRICKET
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",WILLOW_S2
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=85751dd6b56c7831909a5e290646b585:6604d5607c2c316bc6a35cd02cb933c1
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/s5dn9w3vqh/out/v1/df7e48e8633c40c5af68f8aa9ca43214/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",SS_SPORTS_1_[IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f
+#KODIPROP:inputstream.adaptive.stream_headers=origin=https://www.hotstar.com
+#KODIPROP:inputstream.adaptive.stream_headers=referer=https://www.hotstar.com/
+#KODIPROP:inputstream.adaptive.stream_headers=cookie=hdntl=exp=1796888864~acl=%2f*~id=4d3b7de088eeaec2207bbd993c44dd9a~data=hdntl~hmac=e3e1580b087c153fee6a4707781d09c05b430a67bd9fecccf8ba1d625d0400f8
+#EXTVLCOPT:http-origin=https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",A_SPORTS_HD
+https://live.msnetworks.net/a-sports/master.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",SONYLIV_PPV
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5dfe036d4c122a501b6313d09725774d:f898ea53cddbce2788b7856e1681c19a
+https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/ioy7hx40ow/out/v1/0f6a39894300438caad86ede61736ff1/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",SONYLIV_ENG
+https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796856505~acl=/*~id=75012627067867764335426836061189~hmac=d6dc873f36d6f6daf8a29dfa14db04de0e1c6a31437136e1275d064536513479
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",SONYLIV_HIN
+https://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796856505~acl=/*~id=75012627067867764335426836061189~hmac=d6dc873f36d6f6daf8a29dfa14db04de0e1c6a31437136e1275d064536513479
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",PlayZ_TV_Live
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=60dc08aae52f4c0b806a8e43f24a12c8:30d5b579966d822b215ec51a91d8a271
+https://hoast-plm.shop/playztv/links.php?id=mewatch2.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",SD_STREAM
+#KODIPROP:inputstream.adaptive.stream_headers=origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.stream_headers=referer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/HYHYHYAAAAA.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",SD_STREAM
+#KODIPROP:inputstream.adaptive.stream_headers=origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.stream_headers=referer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/HYHYHYAAAAAQQ.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",TNT_SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",EUROSPORT_EN
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9ada9d51e521ee51230960ef875b6f42:a8d895925ccabb044a2c9fa636a764f3
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/kbjpsludyv/out/v1/a2cf27ad758a47449c083e3166f1c3a5/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",EUROSPORT_CZ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=Mozilla/5.0
+https://dash2.antik.sk/stream/nvidia_eurosport2/playlist_cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",EUROSPORT_RU
+#KODIPROP:inputstream.adaptive.stream_headers=referer=https://spovt.ru
+#EXTVLCOPT:http-referrer=https://spovt.ru
+https://spovt.ru/bpk-tv/000002478/tve/index.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",SD_STREAM
+#KODIPROP:inputstream.adaptive.stream_headers=origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.stream_headers=referer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/SASASAAQQ.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",TNT_SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",SD_STREAM
+#KODIPROP:inputstream.adaptive.stream_headers=origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.stream_headers=referer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/KTTTAA.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",WILLOW
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=62cb6a1bc971fe6c6e43131b02419d74:af197f9c7615276d0f69e3feda103657
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/wxvwm40cus/out/v1/bf7c657addef43d0886e03363b4d6db7/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",TNT_SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",FANCODE
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",TAMASHA_PRO
+https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",UNITE8_HIN_HD
+http://103.205.132.29:8081/Unite8-sports-1/index.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",ZEE_ZEST_IN
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735
+https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",UNITE8_SPORTS_IN
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d5859726f4804398b37aa6eb9d571a4f:11c43967054ad1765d919f854889912f
+https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",FANCODE_[IND]
+#KODIPROP:inputstream.adaptive.stream_headers=referer=https://fancode.com/
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+https://in-mc-vod.fancode.com/mumbai/4251071_english_hls_baa49ca01799544_1ta-di_h264/index.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",beIN_SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",TNT_SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",CBS_SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",CBS_SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",TNT_SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",beIN_SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",TSN_SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",WWE_LIVE_FHD
+https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",FOX_SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",EUROSPORT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
+https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",AEW_TV
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=90ea3ce17c88e287c41edc55f5d08073:99542fa51629e7ece3f934388c0e954d
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/out/v1/2670a89c18a64dba9a38e6985df2ce85/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",PLAYZTV_LIVE
+#KODIPROP:inputstream.adaptive.stream_headers=referer=https://gooz.aapmains.net
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/54227/load-playlist
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",WILLOW
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=251803d9deaf5c4123911807d4fc6107:a0260ef0aef28fd9caa4e5f694208e4f
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/fgyds2cly3/out/v1/9bd077afd13c438e86f9f307e397421b/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",TNT_SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",FANCODE
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",WILLOW_SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",TAPMAD
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",SD_STREAM
+#KODIPROP:inputstream.adaptive.stream_headers=origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.stream_headers=referer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/A333Q.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",FANCODE_[IND]
+#KODIPROP:inputstream.adaptive.stream_headers=referer=https://fancode.com/
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+https://in-mc-vod.fancode.com/mumbai/4250959_english_hls_beed0e211631313_2ta-di_h264/index.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",PREMIER_SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",WILLOW
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cd9b62b9be4a7bd7169539a5c93072f0:00eb90c021a3fb9a2ca01c7ba72708e3
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h7fw7f6yb8/out/v1/3bb9888487d041f299f2fe165a35f04e/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",FANCODE
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",TAPMAD_AQ_[ASIA]
+#KODIPROP:inputstream.adaptive.stream_headers=referer=https://tapmad.com/
+#EXTVLCOPT:http-referrer=https://tapmad.com/
+https://multiregion-asia-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",SKY_CRICKET
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=Mozilla
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",EUROSPORT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
+https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",WILLOW_S2
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=24ca0b18d354cd881fe9fd389cfb9c6d:efc83a48e4a765d581f8be3d5366e71d
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/w4qodukrxb/out/v1/80dd2534126b4cbe9171cf9317ac3181/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",A_SPORTS
+https://live.msnetworks.net/a-sports/master.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",T_SPORTS_HD
+https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",A_SPORTS_HD
+https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",TAMASHA_PRO
+https://cdn03lhr-n.tamashaweb.com:8087/appcast/BANvsSAF-SVOD-abr/playlist.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",SD_STREAM
+#KODIPROP:inputstream.adaptive.stream_headers=origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.stream_headers=referer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/HHHHAAQQ.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",FANCODE_[IND]
+#KODIPROP:inputstream.adaptive.stream_headers=referer=https://fancode.com/
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+https://in-mc-vod.fancode.com/mumbai/4250654_english_hls_043f3773b067365_1ta-di_h264/index.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",ONE_PPV
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d
+#KODIPROP:inputstream.adaptive.stream_headers=origin=https://amazon.com
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+#EXTVLCOPT:http-origin=https://amazon.com
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",ONE_FIGHT
+https://fastly.live.brightcove.com/1870589077269940904/ap-northeast-1/6195549636001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoidTBzYTJxLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjE5NTU0OTYzNjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MTk1NTQ5NjM2MDAxIl0sImp0aSI6IjE4NzA1ODkwNzcyNjk5NDA5MDQifQ.lXj1GmSg6qP5Vr089nM3lEvwAspkJUicfhIX0htOsRk/playlist-hls.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",BEIN_SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",AD_SPORTS_EN/AR
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=117c29396ec6fd295880013241a466e1:3dfb883251884e66d784111877c44b13
+https://sps3.starzplayarabia.com/out/v1/95528122fa434bcd948c9ed2e7afabee/index.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",PlayZTV_Live
+#KODIPROP:inputstream.adaptive.stream_headers=origin=https://gooz.aapmains.net
+#KODIPROP:inputstream.adaptive.stream_headers=referer=https://gooz.aapmains.net/
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://gooz.aapmains.net
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+https://chatgpt.hereisman.net/playlist/59992/load-playlist
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",TAPMAD
+#KODIPROP:inputstream.adaptive.stream_headers=referer=https://tapmad.com/
+#EXTVLCOPT:http-referrer=https://tapmad.com/
+https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",EUROSPORT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
+https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",SD_STREAM
+#KODIPROP:inputstream.adaptive.stream_headers=origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.stream_headers=referer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.55/hls/JJJJ.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",USA
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2528301d406f268338c28689c988c81a:e99eef5ed70837235073405367690635
+https://hoast-plm.shop/playztv/links.php?id=usahd.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",WWE_LIVE_FHD
+https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",PlayZTV_WWE
+#KODIPROP:inputstream.adaptive.stream_headers=referer=https://gooz.aapmains.net
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/54963/load-playlist.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",NETFLIX_FHD
+https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",SMACKDOWN_HD
+https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",NETFLIX_HD
+https://jellyfin.fromthyheart.site/dailymotion/live/playlist/2.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",SMACKDOWN_SD
+https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",NETFLIX_SD
+https://jellyfin.fromthyheart.site/dailymotion/live/playlist/3.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",PLAYZ_TV_HD
+https://pz.ekkktb.workers.dev/?q=WWE vs wwe
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",PlayZTV_Live
+#KODIPROP:inputstream.adaptive.stream_headers=origin=https://gooz.aapmains.net
+#KODIPROP:inputstream.adaptive.stream_headers=referer=https://gooz.aapmains.net/
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://gooz.aapmains.net
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+https://chatgpt.hereisman.net/playlist/58881/load-playlist
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",SD_STREAM
+#KODIPROP:inputstream.adaptive.stream_headers=origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.stream_headers=referer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/A555AAAAQQQ.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",...
+https://live.msnetworks.net/ptv-sports/master.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",PLAYZ_TV
+https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",HD_SERVER
+#KODIPROP:inputstream.adaptive.stream_headers=origin=https://gooz.aapmains.net
+#KODIPROP:inputstream.adaptive.stream_headers=referer=https://gooz.aapmains.net/
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://gooz.aapmains.net
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+https://chatgpt.hereisman.net/playlist/58315/load-playlist
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",HD_SERVER
+#KODIPROP:inputstream.adaptive.stream_headers=origin=https://gooz.aapmains.net
+#KODIPROP:inputstream.adaptive.stream_headers=referer=https://gooz.aapmains.net/
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://gooz.aapmains.net
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+https://pl.playlist6.space/playlist/58315/simplefuturetower92/caxi
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",HD_STREAM
+https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",NXT_HD
+https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",NXT_SD
+https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",PlayZ_TV_HD
+#KODIPROP:inputstream.adaptive.stream_headers=origin=https://roxiestreams.info
+#KODIPROP:inputstream.adaptive.stream_headers=referer=https://roxiestreams.info/
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=sec-ch-ua="Chromium";v="143", "Not?A_Brand";v="8"
+#KODIPROP:inputstream.adaptive.stream_headers=sec-ch-ua-mobile=?0
+#KODIPROP:inputstream.adaptive.stream_headers=sec-ch-ua-platform="Android"
+#KODIPROP:inputstream.adaptive.stream_headers=sec-fetch-dest=empty
+#KODIPROP:inputstream.adaptive.stream_headers=sec-fetch-mode=cors
+#KODIPROP:inputstream.adaptive.stream_headers=sec-fetch-site=cross-site
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/
+https://admin2.formaturamaxi.com.br/wwe.m3u8
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",DAZN
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4339adc036fc1a1270d41aa1bef4b16a:640ce635e7ca20a820c51717d85db278
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/s8whotxtvx/out/v1/2edfd49aaf71440e86eb73d7df83c980/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",SONYLIV_PPV
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f6bfe7e7e20c80cb5593272463a69397:7de70b7e6a4f8b1bef9bbb8f0b5ae7fa
+https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/5niwkapwzy/out/v1/c6fd1fd921d848d6baee5355712b460d/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",TNT_SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",TSN_SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
+#KODIPROP:inputstream.adaptive.stream_headers=user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",SPOTV
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ec7ee27d83764e4b845c48cca31c8eef:9c0e4191203fccb0fde34ee29999129e
+https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",SONYLIV_AQ_ASIA
+https://sonydaimenew.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1795995748~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5a4ec25434fec02509e728f7f493ff59cab00e65f717f56780d4ce0f9e3b9e48
+#EXTINF:-1 player-buffer="5" group-title="🔵 LIVE | WORLDWIDE EVENTS",SKY_SPORTS_NZ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=df2d9b6fca9b4f3697bda9614398b991:d10a74b6649741bf8e2687c03f955c90
+https://skygo-playz-links.vercel.app/skynz7.mpd
 
 # ---------------=== 🏏 WILLOW | LIVE EVENTS ===-------------------
 
 #EXTM3U
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:11:02 AM 09-12-2026
+#LAST_UPDATE:12:32 AM 10-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:1
 #UPCOMING_COUNT:19
 
-#EXTINF:-1 tvg-id="B0HLPZMRSV" tvg-name="New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand
+#EXTINF:-1 tvg-id="B0HRS7BRWY" tvg-name="International League T20 2026 - 24th Match - Sharjah Warriorz vs Abu Dhabi Knight Riders" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5e12835a-b193-4fd7-9e14-4e32512cc14b/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",International League T20 2026 - 24th Match - Sharjah Warriorz vs Abu Dhabi Knight Riders
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=251803d9deaf5c4123911807d4fc6107:a0260ef0aef28fd9caa4e5f694208e4f
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/fgyds2cly3/out/v1/9bd077afd13c438e86f9f307e397421b/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=6021da0b9971189f34482f841e4043df:fb326e37e54a922b6a7515f1b25fb639
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcjcrftwjt/out/v1/43529684cb174fabba4830edfe7d279e/cenc.mpd
 # =========================================
 # This m3u link is only for educational purposes
 # =========================================
